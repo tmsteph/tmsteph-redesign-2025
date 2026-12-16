@@ -43,6 +43,14 @@
       "dest": "https://tmsteph.vercel.app/union/$1"
     },
     {
+      "src": "^/grab-list$",
+      "dest": "https://tmsteph.vercel.app/grab-list/"
+    },
+    {
+      "src": "^/grab-list/(.*)$",
+      "dest": "https://tmsteph.vercel.app/grab-list/$1"
+    },
+    {
       "src": "^/human-language$",
       "dest": "https://tmsteph.vercel.app/human-language/"
     },
