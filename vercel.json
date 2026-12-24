@@ -95,6 +95,14 @@
       "dest": "https://portal.3dvr.tech/api/schedule-share"
     },
     {
+      "src": "^/writings$",
+      "dest": "https://tmsteph.vercel.app/writings/"
+    },
+    {
+      "src": "^/writings/(.*)$",
+      "dest": "https://tmsteph.vercel.app/writings/$1"
+    },
+    {
       "handle": "filesystem"
     }
   ]
