@@ -83,6 +83,18 @@
       "dest": "https://tmsteph.vercel.app/recipes/$1"
     },
     {
+      "src": "^/schedule$",
+      "dest": "https://portal.3dvr.tech/schedule/"
+    },
+    {
+      "src": "^/schedule/(.*)$",
+      "dest": "https://portal.3dvr.tech/schedule/"
+    },
+    {
+      "src": "^/api/schedule-share$",
+      "dest": "https://portal.3dvr.tech/api/schedule-share"
+    },
+    {
       "handle": "filesystem"
     }
   ]
